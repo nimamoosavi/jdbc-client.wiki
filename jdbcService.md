@@ -5,7 +5,6 @@ JPA to query any parameter, you can find know about it in {@link <a https://spri
 you must create an interface and extended of it then generate a bean of your interface and use all method that Spring
 Data implement it And then you Access the Spring Data Query Method and Used It in your Interface
 
-### method
 
 List<Object> kafkaMessages()
 > return list of Objects that consume list of Data
