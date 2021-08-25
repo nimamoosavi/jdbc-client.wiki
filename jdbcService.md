@@ -6,8 +6,6 @@ you must create an interface and extended of it then generate a bean of your int
 Data implement it And then you Access the Spring Data Query Method and Used It in your Interface
 
 
-List<Object> kafkaMessages()
-> return list of Objects that consume list of Data
 
 List<Map<String, Object>> queryForList(String sql, MapSqlParameterSource sqlParameterSource)
 
