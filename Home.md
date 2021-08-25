@@ -4,12 +4,12 @@ this interface is the implementation of JpaRepository of Spring Data And JPA and
 you must create an interface and extended of it then generate a bean of your interface and use all method that Spring Data implement it And then you Access the
 Spring Data Query Method and Used It in your Interface
 
-# Sample Project
-this project used Crud Project And Jdbc Project And Core And ...
+## Requirement
 
-- [Sample Project](https://github.com/nimamoosavi/sample-project-crud)
+The library works with Java 8+, ladder Core 1.0.1+ and implemented Crud Project
 
-## Use
+## [Core](https://github.com/nimamoosavi/core/wiki)
+
 To Use this library in your project add dependencies in maven:
 ```xml
 <dependency>
@@ -78,3 +78,8 @@ if you extend from BaseController then call `http://localhost:8080/sample/v1/use
 ###TODOs
 * add operation for check operation like equality between two field
 * add condition on object like user.userInfo.age > 10
+
+# Sample Project
+this project used Crud Project And Jdbc Project And Core And ...
+
+- [Sample Project](https://github.com/nimamoosavi/sample-project-crud)
